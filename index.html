@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10120f">
+    <meta name="description" content="Unduh video dari tautan file langsung yang boleh kamu akses.">
+    <title>HOTMP4 — Video langsung, unduh dengan mudah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="HOTMP4 beranda">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span>HOT<span class="brand-accent">MP4</span></span>
+        </a>
+        <span class="topbar-note"><span class="status-dot"></span> Cepat · simpel · gratis</span>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> VIDEO, TANPA RIBET</p>
+            <h1 id="hero-title">Video favoritmu.<br><span>Langsung tersimpan.</span></h1>
+            <p class="hero-description">Tempel tautan langsung ke file video dan unduh dalam beberapa detik. Tanpa akun, tanpa langkah tambahan.</p>
+
+            <form class="download-card" id="download-form" novalidate>
+              <label for="video-url">TAUTAN FILE VIDEO</label>
+              <div class="input-row">
+                <span class="link-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M10 13.5a4.5 4.5 0 0 0 6.36 0l3-3A4.5 4.5 0 0 0 13 4.14l-1.72 1.72M14 10.5a4.5 4.5 0 0 0-6.36 0l-3 3A4.5 4.5 0 0 0 11 19.86l1.72-1.72" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+                <input id="video-url" name="video-url" type="url" inputmode="url" autocomplete="url" placeholder="https://contoh.com/video.mp4" aria-describedby="form-message" required>
+                <button class="download-button" type="submit">
+                  <span>Download</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3.5v8m0 0 3-3m-3 3-3-3M4.5 13.5v2A1.5 1.5 0 0 0 6 17h8a1.5 1.5 0 0 0 1.5-1.5v-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <p class="form-message" id="form-message" role="status" aria-live="polite">Mendukung tautan file .mp4, .webm, .mov, dan .m4v.</p>
+            </form>
+
+            <div class="trust-row">
+              <span><span class="check-mark">✓</span> Tidak perlu login</span>
+              <span><span class="check-mark">✓</span> Diproses di browser</span>
+              <span><span class="check-mark">✓</span> Satu klik download</span>
+            </div>
+          </div>
+
+          <div class="visual" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="video-art">
+              <div class="art-glow"></div>
+              <div class="art-sun"></div>
+              <div class="art-hill hill-back"></div>
+              <div class="art-hill hill-front"></div>
+              <div class="play-badge">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m9 6.75 9 5.25-9 5.25V6.75Z" fill="currentColor"/></svg>
+              </div>
+              <div class="art-caption"><span>READY TO SAVE</span><span class="caption-dot"></span></div>
+            </div>
+            <div class="floating-chip chip-format"><span class="chip-icon">▶</span><span><b>MP4</b><small>FORMAT VIDEO</small></span></div>
+            <div class="floating-chip chip-speed"><span class="speed-icon">↗</span><span><b>Langsung</b><small>TANPA KONVERSI</small></span></div>
+            <div class="visual-spark spark-one">✳</div>
+            <div class="visual-spark spark-two">✳</div>
+          </div>
+        </section>
+
+        <section class="how-it-works" aria-label="Cara menggunakan HOTMP4">
+          <div class="section-heading">
+            <p class="eyebrow"><span class="eyebrow-line"></span> TIGA LANGKAH MUDAH</p>
+            <h2>Sesederhana itu.</h2>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="step-number">01</span>
+              <div><h3>Salin tautan file</h3><p>Gunakan URL langsung ke file video yang dapat diakses.</p></div>
+            </article>
+            <article class="step">
+              <span class="step-number">02</span>
+              <div><h3>Tempel di sini</h3><p>Pastikan tautan berakhir dengan format video yang didukung.</p></div>
+            </article>
+            <article class="step">
+              <span class="step-number">03</span>
+              <div><h3>Tekan Download</h3><p>Browser akan menyimpan file langsung dari sumbernya.</p></div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="brand footer-brand" href="#" aria-label="HOTMP4 beranda"><span class="brand-mark" aria-hidden="true">H</span><span>HOT<span class="brand-accent">MP4</span></span></a>
+        <p>Gunakan hanya untuk video yang kamu miliki atau berhak unduh.</p>
+        <span class="footer-copy">© 2026 HOTMP4</span>
+      </footer>
+    </div>
+  </body>
+</html>
