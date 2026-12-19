@@ -1,0 +1,8 @@
+name = "hotmp4-worker"
+main = "worker/index.js"
+compatibility_date = "2026-12-19"
+
+[vars]
+# Set these to exact hostnames and site origins; comma-separated.
+ALLOWED_HOSTS = ""
+ALLOWED_ORIGINS = ""
